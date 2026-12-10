@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:pawcare/pages/dashboard_page.dart';
+// import 'package:pawcare/pages/dashboard_page.dart';
+import 'package:pawcare/pages/splashscreen_page.dart';
 
 //Hot reload
 //Hot restart
@@ -10,7 +11,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: DashboardPage(),
+      home: SplashscreenPage(),
     );
   }
 }
