@@ -71,7 +71,7 @@ class RegisterPage extends StatelessWidget {
                         hintText: 'MM/DD/YYYY',
                         readOnly: true,
                         suffixIcon: Icon(Icons.calendar_today),
-                        OnTap: () {
+                        onTap: () {
                           showDatePicker(
                             context: context,
                             firstDate: DateTime(1900),

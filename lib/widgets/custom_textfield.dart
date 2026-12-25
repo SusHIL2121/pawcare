@@ -5,7 +5,7 @@ class CustomTextfield extends StatelessWidget {
   final String hintText;
   final bool obscureText;
   final TextInputType keyboardType;
-  final VoidCallback? OnTap;
+  final VoidCallback? onTap;
   final bool readOnly;
   final Widget? suffixIcon;
 
@@ -16,7 +16,7 @@ class CustomTextfield extends StatelessWidget {
     this.obscureText = false,
     this.keyboardType = TextInputType.text,
     this.readOnly = false,
-    this.OnTap,
+    this.onTap,
     this.suffixIcon,
   });
 
@@ -31,7 +31,7 @@ class CustomTextfield extends StatelessWidget {
           obscureText: obscureText,
           keyboardType: keyboardType,
           readOnly: readOnly,
-          onTap: OnTap,
+          onTap: onTap,
           decoration: InputDecoration(
             hintText: hintText,
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(6)),
