@@ -10,6 +10,7 @@ class CustomTextfield extends StatelessWidget {
     this.readOnly = false,
     this.onTap,
     this.suffixIcon,
+    this.controller,
   });
 
   final String label;
@@ -19,6 +20,7 @@ class CustomTextfield extends StatelessWidget {
   final VoidCallback? onTap;
   final bool readOnly;
   final Widget? suffixIcon;
+  final TextEditingController? controller;
 
   @override
   Widget build(BuildContext context) {
@@ -32,6 +34,7 @@ class CustomTextfield extends StatelessWidget {
         ],
 
         TextField(
+          controller: controller,
           obscureText: obscureText,
           keyboardType: keyboardType,
           readOnly: readOnly,
