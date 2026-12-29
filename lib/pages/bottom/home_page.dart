@@ -5,6 +5,6 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox.expand(child: const Center(child: Text('Home Page')));
+    return const SizedBox.expand(child: Center(child: Text('Home Page')));
   }
 }

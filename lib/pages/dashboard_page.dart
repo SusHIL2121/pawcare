@@ -24,7 +24,10 @@ class _DashboardPageState extends State<DashboardPage> {
     return SizedBox.expand(
       child: Scaffold(
         appBar: AppBar(
-          title: Text("PawCare", style: TextStyle(fontWeight: FontWeight.bold)),
+          title: const Text(
+            'PawCare',
+            style: TextStyle(fontWeight: FontWeight.bold),
+          ),
         ),
         body: lstBottomScreen[_selectedIndex],
         bottomNavigationBar: BottomNavigationBar(
@@ -38,7 +41,7 @@ class _DashboardPageState extends State<DashboardPage> {
             ),
             BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
           ],
-          selectedItemColor: Color(0xFF176B67),
+          selectedItemColor: const Color(0xFF176B67),
           unselectedItemColor: Colors.black,
           currentIndex: _selectedIndex,
           onTap: (index) {
