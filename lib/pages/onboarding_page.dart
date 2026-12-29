@@ -1,8 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:pawcare/pages/login_page.dart';
+import 'package:pawcare/widgets/custom_button.dart';
 
 class OnboardingPage extends StatefulWidget {
-  const new({super.key});
+  const OnboardingPage({super.key});
 
   @override
   State<OnboardingPage> createState() => _OnboardingPageState();
@@ -137,27 +138,9 @@ class _OnboardingPageState extends State<OnboardingPage> {
                 ),
               ),
 
-              SizedBox(
-                width: double.infinity,
-                height: 52,
-                child: ElevatedButton(
-                  onPressed: nextPage,
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: primaryColor,
-                    foregroundColor: Colors.white,
-                    elevation: 0,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(6),
-                    ),
-                  ),
-                  child: Text(
-                    currentPage == 2 ? 'Get started' : 'Next',
-                    style: const TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                ),
+              CustomButton(
+                text: currentPage == 2 ? 'Get started' : 'Next',
+                onPressed: nextPage,
               ),
 
               const SizedBox(height: 40),
