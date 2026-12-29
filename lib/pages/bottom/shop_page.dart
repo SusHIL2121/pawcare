@@ -1,4 +1,3 @@
-
 import 'package:material_ui/material_ui.dart';
 
 class ShopPage extends StatelessWidget {
@@ -6,6 +5,6 @@ class ShopPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox.expand(child: const Center(child: Text('Shop Page'),),);
+    return const SizedBox.expand(child: Center(child: Text('Shop Page')));
   }
 }

@@ -19,19 +19,19 @@ class _LoginPageState extends State<LoginPage> {
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
-            padding: EdgeInsets.all(20),
+            padding: const EdgeInsets.all(20),
             child: Column(
               children: [
-                SizedBox(height: 100),
+                const SizedBox(height: 100),
                 //app logo
                 Image.asset(
                   'assets/images/pawcare_logo.png',
                   height: 100,
                   width: 100,
                 ),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
                 // Login text
-                Text(
+                const Text(
                   'Log in',
                   style: TextStyle(
                     fontSize: 25,
@@ -39,7 +39,7 @@ class _LoginPageState extends State<LoginPage> {
                     color: Color(0xFF176b67),
                   ),
                 ),
-                Text(
+                const Text(
                   'Welcome back! Lets take care of your paw',
                   style: TextStyle(
                     fontSize: 15,
@@ -48,19 +48,19 @@ class _LoginPageState extends State<LoginPage> {
                   ),
                 ),
                 //for email
-                CustomTextfield(
+                const CustomTextfield(
                   label: 'Email',
                   hintText: 'Enter your email',
                   keyboardType: TextInputType.emailAddress,
                 ),
-                SizedBox(height: 17),
+                const SizedBox(height: 17),
                 //for password
-                CustomTextfield(
+                const CustomTextfield(
                   label: 'Password',
                   hintText: 'Enter your password',
                   obscureText: true,
                 ),
-                SizedBox(height: 2),
+                const SizedBox(height: 2),
                 //for forgot password
                 Align(
                   alignment: Alignment.centerRight,
@@ -68,7 +68,7 @@ class _LoginPageState extends State<LoginPage> {
                     onPressed: () {
                       // Handle forgot password logic here
                     },
-                    child: Text(
+                    child: const Text(
                       'Forgot Password?',
                       style: TextStyle(
                         color: Color(0xFF176b67),
@@ -77,7 +77,7 @@ class _LoginPageState extends State<LoginPage> {
                     ),
                   ),
                 ),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
                 // login
                 CustomButton(
                   text: 'Log in',
@@ -85,19 +85,18 @@ class _LoginPageState extends State<LoginPage> {
                     Navigator.pushReplacement(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            DashboardPage(), // Replace with your dashboard page
+                        builder: (context) => const DashboardPage(), // Replace with your dashboard page
                       ),
                     );
                   },
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
 
                 // for Create account
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Text(
+                    const Text(
                       'Don\'t have an account?',
                       style: TextStyle(color: Colors.black),
                     ),
@@ -106,11 +105,11 @@ class _LoginPageState extends State<LoginPage> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (context) => RegisterPage(),
+                            builder: (context) => const RegisterPage(),
                           ),
                         );
                       },
-                      child: Text(
+                      child: const Text(
                         'Create Account',
                         style: TextStyle(
                           color: Color(0xFF176b67),

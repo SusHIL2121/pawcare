@@ -23,12 +23,7 @@ class _DashboardPageState extends State<DashboardPage> {
   Widget build(BuildContext context) {
     return SizedBox.expand(
       child: Scaffold(
-        appBar: AppBar(
-          title: const Text(
-            'PawCare',
-            style: TextStyle(fontWeight: FontWeight.bold),
-          ),
-        ),
+        
         body: lstBottomScreen[_selectedIndex],
         bottomNavigationBar: BottomNavigationBar(
           type: BottomNavigationBarType.fixed,

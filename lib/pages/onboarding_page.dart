@@ -59,7 +59,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
       backgroundColor: Colors.white,
       body: SafeArea(
         child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 22),
+          padding: const EdgeInsets.symmetric(horizontal: 22),
           child: Column(
             children: [
               Expanded(
@@ -79,7 +79,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                           height: 280,
                           width: double.infinity,
                           decoration: BoxDecoration(
-                            color: Color(0xFFDDF3EF),
+                            color: const Color(0xFFDDF3EF),
                             borderRadius: BorderRadius.circular(8),
                           ),
                           child: Image.asset(
@@ -88,44 +88,44 @@ class _OnboardingPageState extends State<OnboardingPage> {
                           ),
                         ),
 
-                        SizedBox(height: 24),
+                        const SizedBox(height: 24),
 
                         Text(
                           titles[index],
                           textAlign: TextAlign.center,
-                          style: TextStyle(
+                          style: const TextStyle(
                             fontSize: 21,
                             fontWeight: FontWeight.bold,
                             color: Color(0xFF222222),
                           ),
                         ),
 
-                        SizedBox(height: 10),
+                        const SizedBox(height: 10),
 
                         Text(
                           descriptions[index],
                           textAlign: TextAlign.center,
-                          style: TextStyle(
+                          style: const TextStyle(
                             fontSize: 14,
                             color: Colors.grey,
                             height: 1.5,
                           ),
                         ),
 
-                        SizedBox(height: 22),
+                        const SizedBox(height: 22),
 
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: List.generate(3, (dotIndex) {
                             return AnimatedContainer(
-                              duration: Duration(milliseconds: 200),
-                              margin: EdgeInsets.symmetric(horizontal: 3),
+                              duration: const Duration(milliseconds: 200),
+                              margin: const EdgeInsets.symmetric(horizontal: 3),
                               height: 7,
                               width: currentPage == dotIndex ? 18 : 7,
                               decoration: BoxDecoration(
                                 color: currentPage == dotIndex
                                     ? primaryColor
-                                    : Color(0xFFBED4D1),
+                                    : const Color(0xFFBED4D1),
                                 borderRadius: BorderRadius.circular(10),
                               ),
                             );
@@ -152,12 +152,15 @@ class _OnboardingPageState extends State<OnboardingPage> {
                   ),
                   child: Text(
                     currentPage == 2 ? 'Get started' : 'Next',
-                    style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                    style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                 ),
               ),
 
-              SizedBox(height: 40),
+              const SizedBox(height: 40),
             ],
           ),
         ),

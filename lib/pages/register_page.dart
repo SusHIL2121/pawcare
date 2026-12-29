@@ -13,7 +13,7 @@ class RegisterPage extends StatelessWidget {
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
-            padding: EdgeInsets.all(20),
+            padding: const EdgeInsets.all(20),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -22,9 +22,9 @@ class RegisterPage extends StatelessWidget {
                   onPressed: () {
                     Navigator.pop(context);
                   },
-                  icon: Icon(Icons.arrow_back),
+                  icon: const Icon(Icons.arrow_back),
                 ),
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
                 Center(
                   child: Column(
                     children: [
@@ -34,9 +34,9 @@ class RegisterPage extends StatelessWidget {
                         height: 100,
                         width: 100,
                       ),
-                      SizedBox(height: 5),
+                      const SizedBox(height: 5),
                       // Register text
-                      Text(
+                      const Text(
                         'Register',
                         style: TextStyle(
                           fontSize: 25,
@@ -44,7 +44,7 @@ class RegisterPage extends StatelessWidget {
                           color: Color(0xFF176b67),
                         ),
                       ),
-                      Text(
+                      const Text(
                         'Create your account to get started!',
                         style: TextStyle(
                           fontSize: 15,
@@ -53,24 +53,24 @@ class RegisterPage extends StatelessWidget {
                         ),
                       ),
                       // name
-                      CustomTextfield(
+                      const CustomTextfield(
                         label: 'Name',
                         hintText: 'Enter your name',
                       ),
-                      SizedBox(height: 17),
+                      const SizedBox(height: 17),
                       // email
-                      CustomTextfield(
+                      const CustomTextfield(
                         label: 'Email',
                         hintText: 'Enter your email',
                         keyboardType: TextInputType.emailAddress,
                       ),
-                      SizedBox(height: 17),
+                      const SizedBox(height: 17),
                       //dob
                       CustomTextfield(
                         label: 'Date of Birth',
                         hintText: 'MM/DD/YYYY',
                         readOnly: true,
-                        suffixIcon: Icon(Icons.calendar_today),
+                        suffixIcon: const Icon(Icons.calendar_today),
                         onTap: () {
                           showDatePicker(
                             context: context,
@@ -80,12 +80,12 @@ class RegisterPage extends StatelessWidget {
                         },
                       ),
                       // password
-                      CustomTextfield(
+                      const CustomTextfield(
                         label: 'Password',
                         hintText: 'Enter your password',
                         obscureText: true,
                       ),
-                      SizedBox(height: 17),
+                      const SizedBox(height: 17),
                       // account created
                       CustomButton(
                         text: 'Create Account',
@@ -93,8 +93,7 @@ class RegisterPage extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) =>
-                                  LoginPage(), // Replace with your login page
+                              builder: (context) => const LoginPage(), // Replace with your login page
                             ),
                           );
                         },

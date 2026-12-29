@@ -1,15 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 class CustomTextfield extends StatelessWidget {
-  final String label;
-  final String hintText;
-  final bool obscureText;
-  final TextInputType keyboardType;
-  final VoidCallback? onTap;
-  final bool readOnly;
-  final Widget? suffixIcon;
-
-  const new({
+  const CustomTextfield({
     super.key,
     required this.label,
     required this.hintText,
@@ -20,13 +12,25 @@ class CustomTextfield extends StatelessWidget {
     this.suffixIcon,
   });
 
+  final String label;
+  final String hintText;
+  final bool obscureText;
+  final TextInputType keyboardType;
+  final VoidCallback? onTap;
+  final bool readOnly;
+  final Widget? suffixIcon;
+
   @override
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
       children: [
-        Text(label, style: const TextStyle(fontSize: 14)),
-        const SizedBox(height: 7),
+        if (label.isNotEmpty) ...[
+          Text(label, style: const TextStyle(fontSize: 14)),
+          const SizedBox(height: 7),
+        ],
+
         TextField(
           obscureText: obscureText,
           keyboardType: keyboardType,
@@ -34,7 +38,12 @@ class CustomTextfield extends StatelessWidget {
           onTap: onTap,
           decoration: InputDecoration(
             hintText: hintText,
-            border: OutlineInputBorder(borderRadius: BorderRadius.circular(6)),
+            suffixIcon: suffixIcon,
+            contentPadding: const EdgeInsets.symmetric(
+              horizontal: 12,
+              vertical: 14,
+            ),
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
           ),
         ),
       ],
